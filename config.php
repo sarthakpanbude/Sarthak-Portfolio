@@ -63,10 +63,10 @@ function get_default_data() {
     return [
         "personal" => [
             "name" => "Sarthak Panbude",
-            "title" => "AI Web Developer & Engineering Student",
-            "headline_roles" => ["AI Web Developer", "Data Analyst", "Engineering Student", "Full Stack Enthusiast"],
-            "bio_short" => "Passionate Engineering Student and AI Web Developer specialized in building intelligent web platforms, data solutions, and highly-performant modern applications.",
-            "bio_long" => "I am an engineering student with a deep focus on integrating Artificial Intelligence with modern Web Technologies. From building secure Java-based systems to analytics dashboards and clean bento-grid user interfaces, I aim to create technology that is both visually stunning and functionally superior. My background spans data analysis, machine learning interfaces, and robust backend engineering.",
+            "title" => "Computer Science Engineering Student & AI Developer",
+            "headline_roles" => ["Computer Science Engineering Student", "AI Developer & Automation Intern", "Data Analyst"],
+            "bio_short" => "Computer Science Engineering Student and AI Developer & Automation Intern specialized in building intelligent systems, automated workflows, and data visualization dashboards.",
+            "bio_long" => "I am a Computer Science Engineering student with a deep focus on Artificial Intelligence and Automation. From training and optimizing machine learning models to creating interactive data dashboards and building clean, responsive interfaces, I aim to deploy intelligent solutions that simplify complex workflows. My background includes hands-on experience as an AI & Automation Intern and a Data Analyst.",
             "profile_image" => "assets/uploads/profile.jpg",
             "resume_url" => "assets/uploads/resume.pdf",
             "whatsapp_number" => "8830106518",
