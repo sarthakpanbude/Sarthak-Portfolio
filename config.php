@@ -127,19 +127,19 @@ function get_default_data() {
         ],
         "services" => [
             [
-                "title" => "AI Integration & Web Dev",
-                "description" => "Building state-of-the-art web applications embedded with Large Language Models, cognitive search, and autonomous agents.",
-                "icon" => "fas fa-brain"
+                "title" => "AI-Powered Business Solutions",
+                "description" => "Developing intelligent solutions that combine AI with web applications, chatbots, automation systems, and productivity tools for businesses.\n\nProjects:\n• AI Chatbots\n• Automation Dashboards\n• CRM Automation\n• Document Automation\n• Portfolio Websites\n• Custom AI Tools",
+                "icon" => "fas fa-rocket"
             ],
             [
-                "title" => "Full Stack Engineering",
-                "description" => "Developing clean, maintainable web architectures with scalable backends in PHP, Java, or Node and lightning-fast user interfaces.",
-                "icon" => "fas fa-code"
+                "title" => "AI Development",
+                "description" => "Building AI applications using LLMs, APIs, prompt engineering, and autonomous agents.",
+                "icon" => "fas fa-robot"
             ],
             [
-                "title" => "Data Analysis & Dashboards",
-                "description" => "Cleaning raw datasets, extracting key performance indicators, and creating visual interactive dashboards to drive business decisions.",
-                "icon" => "fas fa-chart-bar"
+                "title" => "Project Documentation",
+                "description" => "Creating professional project reports, synopsis, presentations, research papers, and technical documentation for engineering and diploma students.",
+                "icon" => "fas fa-file-alt"
             ]
         ],
         "projects" => [
